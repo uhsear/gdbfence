@@ -1984,7 +1984,7 @@ def self_test():
         check(rc == 2 and read(hook) == hook_script("gdbfence.py"),
               "a second --apply refuses to overwrite the hook and changes nothing")
         check("Refusing to overwrite" in out, "and names the file it left alone")
-        check(sh_quote(hook_interpreter()) in out and "python gdbfence" not in out,
+        check(sh_quote(hook_interpreter()) in out and " python gdbfence" not in out,
               "and the line it tells you to add names the interpreter, never a "
               "bare python  <-- pinned defect")
 
